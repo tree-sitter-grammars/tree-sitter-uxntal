@@ -7,13 +7,10 @@
   * @see {@link https://compudanzas.net/uxn_tutorial.html|tutorial}
   */
 
-/* eslint-disable arrow-parens */
-/* eslint-disable camelcase */
-/* eslint-disable-next-line spaced-comment */
 /// <reference types="tree-sitter-cli/dsl" />
 // @ts-check
 
-module.exports = grammar({
+export default grammar({
   name: 'uxntal',
 
   externals: $ => [
