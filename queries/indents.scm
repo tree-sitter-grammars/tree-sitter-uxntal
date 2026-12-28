@@ -7,9 +7,15 @@
 
 "}" @indent_end
 
-[ "{" "}" ] @branch
+[
+  "{"
+  "}"
+] @branch
 
-[ "[" "]" ] @branch
+[
+  "["
+  "]"
+] @branch
 
 [
   (ERROR)

@@ -1,5 +1,4 @@
 ; Scopes
-
 [
   (program)
   (macro)
@@ -8,15 +7,15 @@
 ] @scope
 
 ; References
-
 (identifier) @reference
 
 ; Definitions
-
 (label
   "@"
-  . (identifier) @definition.function)
+  .
+  (identifier) @definition.function)
 
 (macro
   "%"
-  . (identifier) @definition.macro)
+  .
+  (identifier) @definition.macro)
